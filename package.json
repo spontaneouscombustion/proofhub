@@ -12,10 +12,16 @@
   "dependencies": {
     "@nuxt/eslint": "1.9.0",
     "@nuxt/ui": "4.0.0",
+    "appwrite": "^20.1.0",
     "eslint": "^9.0.0",
     "nuxt": "^4.1.2",
     "typescript": "^5.6.3",
     "vue": "^3.5.21",
     "vue-router": "^4.5.1"
-  }
+  },
+  "trustedDependencies": [
+    "@parcel/watcher",
+    "@tailwindcss/oxide",
+    "unrs-resolver"
+  ]
 }
