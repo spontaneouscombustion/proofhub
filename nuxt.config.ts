@@ -1,20 +1,20 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: '2025-07-15',
-  devtools: { enabled: false },
   modules: ['@nuxt/eslint', '@nuxt/ui'],
-  css: ['~/assets/css/main.css'],
   ssr: false,
+  devtools: { enabled: false },
+  css: ['~/assets/css/main.css'],
   runtimeConfig: {
     public: {
       appwriteEndpoint: '',
       appwriteProjectId: '',
       appwriteDbId: '',
-    }
+    },
   },
+  compatibilityDate: '2025-07-15',
   eslint: {
     config: {
-      stylistic: true
-    }
-  }
+      stylistic: true,
+    },
+  },
 })

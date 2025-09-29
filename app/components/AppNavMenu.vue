@@ -6,23 +6,23 @@ const items = ref<NavigationMenuItem[][]>([
     {
       label: 'Home',
       icon: 'i-lucide-home',
-      to: '/'
-    }
+      to: '/',
+    },
   ],
   [
     {
       label: 'Account',
-      to: '/account'
+      to: '/account',
     },
     {
       label: 'Login',
-      to: '/login'
+      to: '/login',
     },
     {
       label: 'Registration',
-      to: '/register'
-    }
-  ]
+      to: '/register',
+    },
+  ],
 ])
 </script>
 
@@ -33,7 +33,11 @@ const items = ref<NavigationMenuItem[][]>([
       <UColorModeButton />
     </template>
     <template #body>
-      <UNavigationMenu :items="items" orientation="vertical" class="-mx-2.5" />
+      <UNavigationMenu
+        :items="items"
+        orientation="vertical"
+        class="-mx-2.5"
+      />
     </template>
   </UHeader>
 </template>

@@ -1,6 +1,6 @@
 export default defineNuxtRouteMiddleware(() => {
   const session = useSession()
-  if( session.user.value ){
+  if (session.user.value) {
     return navigateTo('/')
   }
 })
