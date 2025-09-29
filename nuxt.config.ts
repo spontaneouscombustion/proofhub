@@ -4,5 +4,17 @@ export default defineNuxtConfig({
   devtools: { enabled: false },
   modules: ['@nuxt/eslint', '@nuxt/ui'],
   css: ['~/assets/css/main.css'],
-  ssr: false
+  ssr: false,
+  runtimeConfig: {
+    public: {
+      appwriteEndpoint: '',
+      appwriteProjectId: '',
+      appwriteDbId: '',
+    }
+  },
+  eslint: {
+    config: {
+      stylistic: true
+    }
+  }
 })

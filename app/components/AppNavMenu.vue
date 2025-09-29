@@ -11,6 +11,10 @@ const items = ref<NavigationMenuItem[][]>([
   ],
   [
     {
+      label: 'Account',
+      to: '/account'
+    },
+    {
       label: 'Login',
       to: '/login'
     },
