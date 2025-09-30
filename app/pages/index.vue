@@ -6,7 +6,7 @@ useHead({
 
 <template>
   <UPageHero
-    title="My Personal Content Repository"
-    description="A collection of my PGP-signed documents for easy verification by anyone"
+    title="ProofHub: Your Content, Authenticated"
+    description="A simple public hub for storing pgp-signed documents. Instantly verify digital signatures and ensure data integrity for all your shared content."
   />
 </template>
