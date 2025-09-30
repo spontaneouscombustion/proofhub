@@ -1,5 +1,14 @@
+<script setup lang="ts">
+useHead({
+  title: 'Registration'
+})
+</script>
+
 <template>
-  <div>
-    Registration Page
-  </div>
+  <UPage>
+    <UPageHeader title="Registration"/>
+    <UPageBody>
+      Registration page
+    </UPageBody>
+  </UPage>
 </template>

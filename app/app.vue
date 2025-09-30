@@ -1,3 +1,9 @@
+<script setup lang="ts">
+useHead({
+  titleTemplate: 'ProofHub | %s'
+})
+</script>
+
 <template>
   <UApp>
     <NuxtLoadingIndicator />

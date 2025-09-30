@@ -27,7 +27,7 @@ const items = ref<NavigationMenuItem[][]>([
 </script>
 
 <template>
-  <UHeader title="App Name">
+  <UHeader title="ProofHub">
     <UNavigationMenu :items="items" />
     <template #right>
       <UColorModeButton />
