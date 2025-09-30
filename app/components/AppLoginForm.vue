@@ -28,13 +28,15 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
   try {
     start({ force: true })
     const response = await createByEmailPassword(event.data.email, event.data.password)
-    emit( "onSuccess", response.$id )
+    emit('onSuccess', response.$id)
     toast.add({ title: 'Success', description: 'Welcome back!', color: 'success' })
-  } catch (err) {
+  }
+  catch (err) {
     console.log(err)
     toast.add({ title: 'Error', description: 'Invalid email and password combination.', color: 'error' })
-  } finally {
-    state.password = ""
+  }
+  finally {
+    state.password = ''
     finish()
   }
 }

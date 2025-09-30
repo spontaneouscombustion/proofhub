@@ -1,6 +1,6 @@
 <script setup lang="ts">
 useHead({
-  titleTemplate: 'ProofHub | %s'
+  titleTemplate: 'ProofHub | %s',
 })
 </script>
 

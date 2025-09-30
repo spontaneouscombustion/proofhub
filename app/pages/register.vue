@@ -1,12 +1,12 @@
 <script setup lang="ts">
 useHead({
-  title: 'Registration'
+  title: 'Registration',
 })
 </script>
 
 <template>
   <UPage>
-    <UPageHeader title="Registration"/>
+    <UPageHeader title="Registration" />
     <UPageBody>
       Registration page
     </UPageBody>
