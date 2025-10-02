@@ -1,6 +1,10 @@
 <script setup lang="ts">
 definePageMeta({
-  middleware: 'auth',
+  middleware: ['auth'],
+})
+
+useHead({
+  title: 'Account',
 })
 </script>
 

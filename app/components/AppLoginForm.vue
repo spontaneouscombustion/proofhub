@@ -3,7 +3,7 @@ import * as v from 'valibot'
 import type { FormSubmitEvent } from '@nuxt/ui'
 
 const emit = defineEmits<{
-  onSuccess: [id: string]
+  onSessionCreate: [id: string]
 }>()
 
 const { start, finish } = useLoadingIndicator()
@@ -23,13 +23,11 @@ const state = reactive({
 })
 
 async function onSubmit(event: FormSubmitEvent<Schema>) {
-  console.log(event.data)
-  // const result = v.parse()
   try {
     start({ force: true })
     const response = await createByEmailPassword(event.data.email, event.data.password)
-    emit('onSuccess', response.$id)
     toast.add({ title: 'Success', description: 'Welcome back!', color: 'success' })
+    emit('onSessionCreate', response.$id)
   }
   catch (err) {
     console.log(err)
