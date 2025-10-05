@@ -37,7 +37,7 @@ function handleLogout() {
     <UNavigationMenu :items="items" />
     <template #right>
       <UColorModeButton />
-      <UButton
+      <UButton v-if="session"
         color="red"
         variant="solid"
         @click="handleLogout()"
@@ -51,18 +51,16 @@ function handleLogout() {
         orientation="vertical"
         class="-mx-2.5"
       />
-      <template v-if="session.value">
-        <div class="px-2.5 mt-2">
-          <UButton
-            color="red"
-            block
-            variant="soft"
-            @click="handleLogout()"
-          >
-            Logout
-          </UButton>
-        </div>
-      </template>
+      <div class="px-2.5 mt-2" v-if="session">
+        <UButton
+          color="red"
+          block
+          variant="soft"
+          @click="handleLogout()"
+        >
+          Logout
+        </UButton>
+      </div>
     </template>
   </UHeader>
 </template>
